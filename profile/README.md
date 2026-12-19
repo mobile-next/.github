@@ -25,7 +25,7 @@ npx @mobilenext/mobile-mcp@latest install
     <a href="https://github.com/mobile-next/mobile-mcp">
         <img src="https://img.shields.io/github/contributors/mobile-next/mobile-mcp?color=green" alt="Mobile Next Downloads" />
     </a>  
-    <a href="http://mobilenexthq.com/join-slack">
+    <a href="https://mobilenext.ai/join-slack">
         <img src="https://img.shields.io/badge/join-Slack-blueviolet?logo=slack&style=flat" alt="Slack community channel" />
     </a>	
 </p>
